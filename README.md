@@ -246,14 +246,15 @@ A platform for managing student certificates and approvals.
 ---
 
 ## 🏆 GITHUB TROPHIES
+<h2 align="center">🏆 GITHUB TROPHIES</h2>
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=areebkittur&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%" />
-
-</div>
-
----
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=areebkittur&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=10"
+    width="100%"
+    alt="Areeb GitHub Trophies"
+  />
+</p>
 
 ## 🌌 3D CONTRIBUTION UNIVERSE
 

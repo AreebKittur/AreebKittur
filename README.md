@@ -246,7 +246,6 @@ A platform for managing student certificates and approvals.
 ---
 
 ## 🏆 GITHUB TROPHIES
-<h2 align="center">🏆 GITHUB TROPHIES</h2>
 
 <p align="center">
   <img
